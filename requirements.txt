@@ -1,0 +1,9 @@
+docker
+autogen-ext[docker]
+autogen-agentchat
+autogen-core
+autogen-ext
+openai
+tiktoken
+dotenv
+streamlit

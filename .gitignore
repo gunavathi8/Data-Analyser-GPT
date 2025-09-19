@@ -1,0 +1,7 @@
+autogen-venv/
+.env
+__pycache__/
+*.pyc
+test_openai.py
+Titanic_dataset.csv
+Streamlit_output.pdf
